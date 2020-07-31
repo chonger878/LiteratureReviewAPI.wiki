@@ -10,6 +10,10 @@ If 0, all articles are added to the graph. If 1, only the most relevant AND high
 ## Allow Unconnected Nodes
 ### (default: false)
 Toggle for if nodes not connected to any other nodes are shown in the Graph
+## Force Query
+By using Force Query instead of the regular search, it forces the app to search Google Scholar instead of using a cache where available. This is only recommended if you're looking for articles written very recently.
+## Abort
+This will stop the graph traversal mid-search. (It may take a minute before it's done terminating)
 # Advanced Settings
 ## Query terms
 ### `<*query> Author:<name>`
