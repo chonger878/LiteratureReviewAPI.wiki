@@ -1,10 +1,12 @@
-# Main settings
+# Main parameters
 ## Search Depth
 ### (default: 8)
-The number of articles extensively searched
+The number of articles extensively searched (each looking at ~20 other articles per [page](#Query-Pages))
 ## Minimum Relevance
 ### (default: 0.5)
-The threshold for plotting an Article on the Graph
+The threshold for plotting an Article on the Graph.
+
+If 0, all articles are added to the graph. If 1, only the most relevant AND highly cited articles are added to the graph (sometimes this results in zero articles).
 ## Allow Unconnected Nodes
 ### (default: false)
 Toggle for if nodes not connected to any other nodes are shown in the Graph
@@ -21,7 +23,7 @@ automata author:John author:Conway
 author:Stephen author:Hawking author:Leonard author:Mlodinow
 ```
 ## Depth Weight & Depth Magnitude
-### (both default: 0.5)
+### (both: default: 0.5)
 Determines how much emphasis is given to how many recursive searches it takes to get to an article from the initial search, like "how many clicks away" it would be, as well as how far down the screen. 
 ## Initial Breadth (default: 5/10)
 Of the first 10 articles, how many are immediately deemed relevant and thus searched
