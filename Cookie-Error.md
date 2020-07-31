@@ -12,7 +12,7 @@ Once you're on the results page, use the Network tab of the developer tools (`F1
 
 ![Cookie and User-Agent in Network Tab scholar?](https://cdn.discordapp.com/attachments/729447429149032528/736350901425406032/unknown.png)
 
-It should be the first document loaded, starting with "scholar?". The Cookie and User-Agent will be in the Headers section. If you don't see it, make sure you either have `All` or `Doc` selected in the Request filter.
+It should be the first document loaded, starting with `scholar?`. The Cookie and User-Agent will be in the Headers section. If you don't see it, make sure you either have `All` or `Doc` selected in the Request filter. If you still don't see it, refresh the page.
 
 Copy+Paste these into their respective fields in the Desktop app, and type `Enter` or click `OK`. It should be good for a little while now.
 
