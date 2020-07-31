@@ -1,4 +1,4 @@
-If you're seeing this error,
+If you're seeing this,
 
 ![Either change your IP address or get the request cookie from Google Scholar](https://cdn.discordapp.com/attachments/674507197467590656/738635572427489380/unknown.png)
 
