@@ -1,0 +1,14 @@
+*Scholarly Graphs* was made as part of Code Labs 2020 https://labs.codeday.org/ By Edward, Erica, and Jovan oversaw by Aditi. 
+
+Aditi proposed the problem of wanting to find scholarly articles in some arbitrary field of study but not being able to easily identify the more important literature. 
+https://aditink.github.io/literature/2020/04/12/literature-review.html
+
+The solution: To Scour Google Scholar with the initial search term and the relationships between the most relevant results based on citations, relevance, citation counts, and related articles.
+
+There are two versions of the app; the [web app](http://chonger878.github.io/LiteratureReviewAPI/search), and the [Desktop app](https://github.com/chonger878/LiteratureReviewAPI/raw/Edward-front/src/client/Scholarly%20Graphs-0.1.0%20Setup.exe). 
+
+## Why use the [web app](http://chonger878.github.io/LiteratureReviewAPI/search)?
+The web app lets you get a feel for what results look like, and lets you make some of the most common searches.
+
+## Why use the [Desktop app](https://github.com/chonger878/LiteratureReviewAPI/raw/Edward-front/src/client/Scholarly%20Graphs-0.1.0%20Setup.exe)?
+The web app is limited to queries already cataloged by us. With the Desktop app, you are no longer restricted to just our database, you can search anything you want to with as much precision as you want.
