@@ -1,4 +1,4 @@
-*Scholarly Graphs* was made By [Edward](https://github.com/EFHIII), [Erica](https://github.com/chonger878), [Jovan](https://github.com/jovanpet) and overseen by [Aditi](https://github.com/aditink) as part of [Code Labs](https://labs.codeday.org/) 2020. 
+*Scholarly-X* was made By [Edward](https://github.com/EFHIII), [Erica](https://github.com/chonger878), [Jovan](https://github.com/jovanpet) and overseen by [Aditi](https://github.com/aditink) as part of [Code Labs](https://labs.codeday.org/) 2020. 
 
 Aditi proposed the problem of wanting to find scholarly articles in some arbitrary field of study but not being able to easily identify the more important literature. 
 https://aditink.github.io/literature/2020/04/12/literature-review.html
