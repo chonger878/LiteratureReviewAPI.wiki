@@ -1,4 +1,4 @@
-*Scholarly Graphs* was made as part of Code Labs 2020 https://labs.codeday.org/ By [Edward](https://github.com/EFHIII), [Erica](https://github.com/chonger878), and Jovan oversaw by [Aditi](https://github.com/aditink). 
+*Scholarly Graphs* was made as part of [Code Labs](https://labs.codeday.org/) 2020 By [Edward](https://github.com/EFHIII), [Erica](https://github.com/chonger878), and Jovan oversaw by [Aditi](https://github.com/aditink). 
 
 Aditi proposed the problem of wanting to find scholarly articles in some arbitrary field of study but not being able to easily identify the more important literature. 
 https://aditink.github.io/literature/2020/04/12/literature-review.html
