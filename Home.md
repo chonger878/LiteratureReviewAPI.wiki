@@ -7,7 +7,7 @@ The solution: Scour Google Scholar with the initial search term and programmatic
 
 There are two versions of the app; the [web app](http://chonger878.github.io/LiteratureReviewAPI/search), and the [Desktop app](https://github.com/chonger878/LiteratureReviewAPI/raw/Edward-front/src/client/Scholarly%20Graphs-0.1.0%20Setup.exe). 
 
-## Why use the [web app](http://chonger878.github.io/LiteratureReviewAPI/landing)?
+## Why use the [web app](http://chonger878.github.io/LiteratureReviewAPI/search)?
 The web app lets you get a feel for what results look like, and lets you make some of the most common searches.
 
 ## Why use the [Desktop app](https://github.com/chonger878/LiteratureReviewAPI/raw/Edward-front/src/client/Scholarly%20Graphs-0.1.0%20Setup.exe)?
