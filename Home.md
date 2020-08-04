@@ -1,6 +1,6 @@
-*Scholarly-X* was made By [Edward](https://github.com/EFHIII), [Erica](https://github.com/chonger878), [Jovan](https://github.com/jovanpet) and overseen by [Aditi](https://github.com/aditink) as part of [Code Labs](https://labs.codeday.org/) 2020. 
+*Scholarly Graphs* was made By [Edward](https://github.com/EFHIII), [Erica](https://github.com/chonger878), [Jovan](https://github.com/jovanpet) and overseen by [Aditi](https://github.com/aditink) as part of [Code Labs](https://labs.codeday.org/) 2020. 
 
-Scholarly-X allows users to easily familiarize themselves with new technical subjects. Generally, the best way to do this is by reading seminal papers. However, given only a single reference starting point, it is hard to identify what else to read.
+Scholarly Graphs allows users to easily familiarize themselves with new technical subjects. Generally, the best way to do this is by reading seminal papers. However, given only a single reference starting point, it is hard to identify what else to read.
 https://aditink.github.io/literature/2020/04/12/literature-review.html
 
 The solution: Scour Google Scholar with the initial search term and programmatically identify the relationships between the most relevant articles based on citations, relevance, citation counts, and related articles. 
