@@ -6,7 +6,7 @@ To install the extension, download the [zip file](https://github.com/chonger878/
 
 ![Load Unpacked Button](https://cdn.discordapp.com/attachments/674507197467590656/740047117313376337/unknown.png)
 
-And select the `Scholar Cookie` folder you prepared earlier.
+and select the `Scholar Cookie` folder you prepared earlier.
 
 You should now see something like:
 
