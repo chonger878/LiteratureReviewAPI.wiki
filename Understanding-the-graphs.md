@@ -6,6 +6,10 @@ Each node works as a link to the source article, and, upon hovering, shows a too
 
 Clicking the box will take you to the Google Scholar page with all versions of the article, for example: [Information Theory and Statistical Mechanics](https://scholar.google.com/scholar?hl=en&as_sdt=0,5&cluster=11741766459931279286)
 
+Clicking in the whitespace area of the graph will take you to an SVG of the graph for zoomed-in viewing. (makes reading large graphs easier)
+Right-clicking and `Open link in a new tab` will take you to a data-url where you can save the SVG if you wish.
+*This will probably only work on Chrome*
+
 Articles at the top are usually the oldest articles and often the most influential. You can further identify important papers by looking at their color.
 
 ![Color key](https://chonger878.github.io/LiteratureReviewAPI/search/key.png)
