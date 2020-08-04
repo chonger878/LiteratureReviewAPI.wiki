@@ -8,3 +8,14 @@ Bluer articles are most relevant, while red/orange/yellow articles are least rel
 brighter articles (yellow, green, cyan) are most cited while darker articles (red/purple/dark blue) are not very cited.
 
 *NOTE: Depending on your settings, the same article can be given different colors due to different interpretations of how relevant it is.*
+
+## Example
+![Graph image](https://raw.githubusercontent.com/chonger878/LiteratureReviewAPI/master/src/electron/src/graph.svg)
+
+*Graph for the query `Information Theory`*
+
+In this Graph, 2 publications of *A Mathematical Theory of Communication* happened to be interpreted as different articles. This is not very common, but it emphasizes to us that it was probably pretty important. We get further evidence of its importance by it being in the top row, and being, at a minimum, an indirect parent to all the other articles except one (*Information Theory and Reliable Communication*).
+
+We can see that *Information Theory and Statistical Mechanics* and the left version of *A Mathematical Theory of Communication* are both about equally relevant, and *A Mathematical Theory of Communication* is the most cited (indicated by its brighter color). 
+
+Note that although *A Mathematical Theory of Communication*'s greenish-blue may appear less blue than *Information Theory and Statistical Mechanics*'s greyish-blue, that's largely due to the "blueness" being overpowered by the "brightness" which for slightly above-average relevancy articles, makes them go from purple to greyish-blue to light-green.
