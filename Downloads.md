@@ -7,7 +7,8 @@ Download the [setup.exe](https://github.com/chonger878/LiteratureReviewAPI/raw/m
 
 ## Linux
 (These haven't been thoroughly tested)
-Recomended: [Debian](https://github.com/chonger878/LiteratureReviewAPI/raw/master/scholarly-graphs_1.0.0_amd64.deb) (.deb)
+
+[Debian](https://github.com/chonger878/LiteratureReviewAPI/raw/master/scholarly-graphs_1.0.0_amd64.deb) (.deb)
 
 [Red Hat Package](https://github.com/chonger878/LiteratureReviewAPI/raw/master/Scholarly-Graphs-1.0.0-1.x86_64.rpm) (.rpm)
 
