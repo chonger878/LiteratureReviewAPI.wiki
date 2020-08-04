@@ -2,7 +2,7 @@ The [Scholar Cookie](https://github.com/chonger878/LiteratureReviewAPI/tree/mast
 
 ![Scholar Cookie](https://cdn.discordapp.com/attachments/674507197467590656/740043555493642290/unknown.png)
 
-To install the extension, download the [zip file](https://github.com/chonger878/LiteratureReviewAPI/raw/master/src/Chrome-Cookie-Getting-Extension/Scholar%20Cookie.zip) and extract it to wherever you want the folder to live, in Chrome go to [chrome://extensions](chrome://extensions), Click the `Load Unpacked` button:
+To install the extension, download the [zip file](https://github.com/chonger878/LiteratureReviewAPI/raw/master/src/Chrome-Cookie-Getting-Extension/Scholar%20Cookie.zip) and extract it to wherever you want the folder to live, in Chrome go to `chrome://extensions`, Click the `Load Unpacked` button:
 
 ![Load Unpacked Button](https://cdn.discordapp.com/attachments/674507197467590656/740047117313376337/unknown.png)
 
