@@ -1,6 +1,12 @@
 Each graph is rendered with connections going from parent articles to child articles (child articles are articles that cite the parent). These connections are arrows (usually) going from top to bottom.
 
-Articles at the top are the oldest articles (although not always) and often the most influential. You can further identify important papers by looking at their color.
+Each node works as a link to the source article, and, upon hovering, shows a tooltip with the author, year of publication, publisher, and the number of articles that cite it.
+
+[![Tooltip](https://cdn.discordapp.com/attachments/674507197467590656/740084141822836776/unknown.png)](https://scholar.google.com/scholar?hl=en&as_sdt=0,5&cluster=11741766459931279286)
+
+Clicking the box will take you to the Google Scholar page with all versions of the article, for example: [Information Theory and Statistical Mechanics](https://scholar.google.com/scholar?hl=en&as_sdt=0,5&cluster=11741766459931279286)
+
+Articles at the top are usually the oldest articles and often the most influential. You can further identify important papers by looking at their color.
 
 ![Color key](https://chonger878.github.io/LiteratureReviewAPI/search/key.png)
 
