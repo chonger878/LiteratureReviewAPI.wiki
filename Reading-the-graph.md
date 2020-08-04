@@ -1,4 +1,3 @@
-# Reading the graph
 Each graph is rendered with connections going from parent articles to child articles (child articles are articles that cite the parent). These connections are arrows (usually) going from top to bottom.
 
 Articles at the top are the oldest articles (although not always) and often the most influential. You can further identify important papers by looking at their color.
