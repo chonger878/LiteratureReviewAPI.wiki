@@ -16,7 +16,7 @@ Download the [setup.exe](https://github.com/chonger878/LiteratureReviewAPI/raw/m
 currently not supported
 
 # Troubleshoot
-For Linux, it's possible the user doesn't have permission to read from the file location that the app installed
+For Linux, it's possible the user doesn't have permission to read from the file location that the app is installed
 
 Running The following command in the folder of the app (probably `/usr/lib` should fix it (replace `<USER>` with the current user's name)
 ```
