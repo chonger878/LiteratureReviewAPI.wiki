@@ -17,3 +17,5 @@ It should be the first document loaded, starting with `scholar?`. The Cookie and
 Copy+Paste these into their respective fields in the Desktop app, and type `Enter` or click `OK`. It should be good for a little while now.
 
 If it comes up again, repeat the process above; the User-Agent will auto-fill after you've put it in at least once. If it's not making any searches in between, make sure you copied both the cookie and the user-agent correctly.
+
+If you find this too tedious (and you're using Chrome), there's a chrome extension that automates copying the cookie, see [this page]() for more information.
