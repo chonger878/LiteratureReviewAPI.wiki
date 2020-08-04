@@ -18,4 +18,4 @@ Copy+Paste these into their respective fields in the Desktop app, and type `Ente
 
 If it comes up again, repeat the process above; the User-Agent will auto-fill after you've put it in at least once. If it's not making any searches in between, make sure you copied both the cookie and the user-agent correctly.
 
-If you find this too tedious (and you're using Chrome), there's a chrome extension that automates copying the cookie, see [this page]() for more information.
+If you find this too tedious (and you're using Chrome), there's a chrome extension that automates copying the cookie, see [this page](https://github.com/chonger878/LiteratureReviewAPI/wiki/Chrome-extension:-Scholar-Cookie) for more information.
