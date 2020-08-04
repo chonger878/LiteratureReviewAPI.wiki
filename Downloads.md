@@ -3,7 +3,7 @@ These downloads are for the Desktop version.
 Also see the [code](https://github.com/chonger878/LiteratureReviewAPI) or [web app](http://chonger878.github.io/LiteratureReviewAPI/search)
 
 ## [Windows](https://github.com/chonger878/LiteratureReviewAPI/releases/download/v1.0.0/Scholarly.Graphs-1.0.0.Setup.exe)
-Download the [setup.exe](https://github.com/chonger878/LiteratureReviewAPI/releases/download/v1.0.0/Scholarly.Graphs-1.0.0.Setup.exe) and run. The setup.exe will create a shortcut on your desktop.
+Download [setup.exe](https://github.com/chonger878/LiteratureReviewAPI/releases/download/v1.0.0/Scholarly.Graphs-1.0.0.Setup.exe) and run. The setup.exe will create a shortcut on your desktop.
 
 ## Linux
 (These haven't been thoroughly tested)
