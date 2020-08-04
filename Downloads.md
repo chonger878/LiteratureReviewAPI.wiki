@@ -25,4 +25,4 @@ sudo chown -R <USER>: scholarly-graphs
 
 ![sudo chown -R <USER>: scholarly-graphs](https://cdn.discordapp.com/attachments/674507197467590656/739821270983639090/unknown.png)
 
-If the install doesn't work, you can still use the [web app](http://chonger878.github.io/LiteratureReviewAPI/search) or you could try building the app by cloning the [electron folder](https://github.com/chonger878/LiteratureReviewAPI/tree/master/src/electron), `npm install`, and `npm run build` (You may need to write code for cross-compatibility yourself)
+If the install doesn't work, you can still use the [web app](http://chonger878.github.io/LiteratureReviewAPI/search) or you could try building the app by cloning the [electron folder](https://github.com/chonger878/LiteratureReviewAPI/tree/master/src/electron), `npm install`, and `npm start` (You may need to write code for cross-compatibility yourself)
